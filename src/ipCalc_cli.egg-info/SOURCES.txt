@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+setup.cfg
+src/ipCalc_cli.egg-info/PKG-INFO
+src/ipCalc_cli.egg-info/SOURCES.txt
+src/ipCalc_cli.egg-info/dependency_links.txt
+src/ipCalc_cli.egg-info/entry_points.txt
+src/ipCalc_cli.egg-info/requires.txt
+src/ipCalc_cli.egg-info/top_level.txt
+src/ipcalc/__init__.py
+src/ipcalc/cli.py

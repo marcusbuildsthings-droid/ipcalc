@@ -1,0 +1,2 @@
+[console_scripts]
+ipcalc = ipcalc.cli:cli
